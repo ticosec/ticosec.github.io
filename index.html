@@ -1,0 +1,52 @@
+---
+layout: default
+---
+<div class="hero">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/assets/banner.png' | relative_url }}">
+    <img class="banner" src="{{ '/assets/banner.gif' | relative_url }}" alt="ticosec">
+  </picture>
+  <button type="button" id="music" aria-pressed="false">music: off</button>
+  <audio id="theme" src="{{ '/assets/theme.mp3' | relative_url }}" loop preload="none"></audio>
+</div>
+<script>
+  const btn = document.getElementById('music');
+  const audio = document.getElementById('theme');
+  audio.volume = 0.4;
+  function show() {
+    btn.textContent = audio.paused ? 'music: off' : 'music: on';
+    btn.setAttribute('aria-pressed', String(!audio.paused));
+  }
+  btn.addEventListener('click', () => {
+    if (audio.paused) audio.play().catch(show); else audio.pause();
+  });
+  audio.addEventListener('play', show);
+  audio.addEventListener('pause', show);
+</script>
+
+<section class="bio">
+  <img src="{{ '/assets/avatar.jpg' | relative_url }}" alt="Avatar" width="110" height="110">
+  <div>
+    <h1>{{ site.title }}</h1>
+    <p class="meta">Pentester</p>
+    <p>{{ site.description }}</p>
+    <p><a href="https://github.com/{{ site.github_user }}">github</a> · <a href="{{ site.discord }}" target="_blank" rel="noopener">discord</a></p>
+  </div>
+</section>
+
+<p class="prompt">$ ls articles/ <span># {{ site.posts.size }} file(s)</span></p>
+<ul class="posts">
+{% for post in site.posts %}
+  {% assign minutes = post.content | strip_html | number_of_words | divided_by: 200 | plus: 1 %}
+  <li>
+    <span class="meta">{{ post.date | date: "%Y-%m-%d" }}</span>
+    <div>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      <div class="meta">{% for tag in post.tags %}#{{ tag }} {% endfor %}</div>
+    </div>
+    <span class="meta">{{ minutes }} min</span>
+  </li>
+{% else %}
+  <li>No articles yet.</li>
+{% endfor %}
+</ul>

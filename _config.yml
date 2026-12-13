@@ -1,0 +1,11 @@
+# Your info
+title: "ticosec"
+description: "Pentesting, studies and projects"
+github_user: "ticosec"
+
+discord: "https://discord.gg/xaJZ8GGvNe"
+lang: en
+timezone: America/Sao_Paulo
+permalink: /articles/:title/
+markdown: kramdown
+exclude: [README.md]
