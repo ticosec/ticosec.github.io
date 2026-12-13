@@ -30,10 +30,10 @@ layout: default
     <h1>{{ site.title }}</h1>
     <p class="meta">Pentester</p>
     <p>{{ site.description }}</p>
-    <p class="social">
-      <a href="https://tryhackme.com/p/ticoo" target="_blank" rel="noopener" aria-label="TryHackMe" title="TryHackMe"><span style="-webkit-mask-image:url('{{ '/assets/icon-tryhackme.svg' | relative_url }}'); mask-image:url('{{ '/assets/icon-tryhackme.svg' | relative_url }}')"></span></a>
-      <a href="https://github.com/{{ site.github_user }}" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><span style="-webkit-mask-image:url('{{ '/assets/icon-github.svg' | relative_url }}'); mask-image:url('{{ '/assets/icon-github.svg' | relative_url }}')"></span></a>
-      <a href="{{ site.discord }}" target="_blank" rel="noopener" aria-label="Discord" title="Discord"><span style="-webkit-mask-image:url('{{ '/assets/icon-discord.svg' | relative_url }}'); mask-image:url('{{ '/assets/icon-discord.svg' | relative_url }}')"></span></a>
+    <p class="social" style="display:flex; gap:14px; margin-top:10px">
+      <a href="https://tryhackme.com/p/ticoo" target="_blank" rel="noopener" title="TryHackMe"><img src="https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/tryhackme.svg" alt="TryHackMe" width="22" height="22" style="filter:invert(.6); border:0"></a>
+      <a href="https://github.com/{{ site.github_user }}" target="_blank" rel="noopener" title="GitHub"><img src="https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/github.svg" alt="GitHub" width="22" height="22" style="filter:invert(.6); border:0"></a>
+      <a href="{{ site.discord }}" target="_blank" rel="noopener" title="Discord"><img src="https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/discord.svg" alt="Discord" width="22" height="22" style="filter:invert(.6); border:0"></a>
     </p>
   </div>
 </section>
