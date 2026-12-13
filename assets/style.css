@@ -40,3 +40,6 @@ footer { padding:20px 0; border-top:1px solid #1d2a35; font-size:.85rem; }
 .posts a { color:var(--text); }
 .posts a:hover { color:var(--green); }
 @media (max-width:520px) { .posts li { grid-template-columns:1fr auto; } .posts li > div { grid-column:1 / -1; grid-row:2; } }
+.bio .social { display:flex; gap:14px; margin-top:10px; }
+.social span { display:block; width:20px; height:20px; background:var(--muted); -webkit-mask-size:contain; mask-size:contain; -webkit-mask-repeat:no-repeat; mask-repeat:no-repeat; -webkit-mask-position:center; mask-position:center; }
+.social a:hover span, .social a:focus-visible span { background:var(--text); }

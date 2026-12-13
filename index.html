@@ -30,7 +30,11 @@ layout: default
     <h1>{{ site.title }}</h1>
     <p class="meta">Pentester</p>
     <p>{{ site.description }}</p>
-    <p><a href="https://github.com/{{ site.github_user }}">github</a> · <a href="{{ site.discord }}" target="_blank" rel="noopener">discord</a></p>
+    <p class="social">
+      <a href="https://tryhackme.com/p/ticoo" target="_blank" rel="noopener" aria-label="TryHackMe" title="TryHackMe"><span style="-webkit-mask-image:url('{{ '/assets/icon-tryhackme.svg' | relative_url }}'); mask-image:url('{{ '/assets/icon-tryhackme.svg' | relative_url }}')"></span></a>
+      <a href="https://github.com/{{ site.github_user }}" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><span style="-webkit-mask-image:url('{{ '/assets/icon-github.svg' | relative_url }}'); mask-image:url('{{ '/assets/icon-github.svg' | relative_url }}')"></span></a>
+      <a href="{{ site.discord }}" target="_blank" rel="noopener" aria-label="Discord" title="Discord"><span style="-webkit-mask-image:url('{{ '/assets/icon-discord.svg' | relative_url }}'); mask-image:url('{{ '/assets/icon-discord.svg' | relative_url }}')"></span></a>
+    </p>
   </div>
 </section>
 
