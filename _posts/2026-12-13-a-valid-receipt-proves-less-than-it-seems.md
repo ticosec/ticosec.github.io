@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "A valid receipt proves less than it seems"
-tags: [confidential-computing, attestation, ai-security]
+title: "Attestation Semantics in Confidential AI"
+tags: [AI security]
 ---
 I started looking into this for a very simple reason: I needed to explain in a chat what actually happens when a "confidential AI" service says inference ran inside an enclave. I went and read three different sets of documentation. All of them described the hardware carefully and had diagrams of the cryptography, but none explained what the client does in practice the moment it receives the signed document.
 
